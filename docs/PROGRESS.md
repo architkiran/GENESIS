@@ -26,6 +26,10 @@ The 18,000-tick checks are accelerated headless equivalents of 30 minutes at 1×
 
 This delivers the playable foundation underlying phases 0–2, not every acceptance detail or the entire master-prompt vision. Buildings beyond homes are currently landmarks, communities are seeded, and representatives use a basic trust-selection rule. There is no business accounting, taxes, inherited wealth, reproduction, dynamic community formation or language-model feature yet. Building-specific inspectors and finer-grained persistence recovery UI also remain future work.
 
+## Delivery
+
+First playable milestone committed and pushed to `architkiran/GENESIS` on `main` as `539fc7f`. The local development server is available at http://127.0.0.1:5173 while its process remains running. Restart with `npm run dev` after stopping it. The standalone progress page is `/build.html`; the same Build room is available inside the app.
+
 ## Next implementation order
 
 1. Add real business/workplace inventory and expense/income accounting, then expose it in the Observatory.
